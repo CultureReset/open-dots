@@ -1,3 +1,14 @@
+> **CultureReset fork of [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent).** A self-hosted AI agent workspace: named agents with instructions, memory, routines, their own isolated computer, and approval before they act.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** This copy's history does not share commits with upstream, so it is an imported copy rather than a synced fork.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/Anil-matcha/suparagent).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Open Dots: Open-Source Personal AI Agent Workspace
 
 

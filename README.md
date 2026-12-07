@@ -1,11 +1,19 @@
-> **CultureReset fork of [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent).** A self-hosted AI agent workspace: named agents with instructions, memory, routines, their own isolated computer, and approval before they act.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** This copy's history does not share commits with upstream, so it is an imported copy rather than a synced fork.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/Anil-matcha/suparagent).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent)** (default branch `main`). Upstream describes itself as: A self-hosted AI agent workspace: named agents with instructions, memory, routines, their own isolated computer, and approval before they act.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy's history shares no commits with upstream's current `main`, so GitHub cannot compare them. It is an imported copy, not a synced fork. The only CultureReset commit is the README note listed below (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/Anil-matcha/suparagent).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `b274ebd` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
